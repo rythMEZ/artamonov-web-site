@@ -1,6 +1,8 @@
 import type { MetadataRoute } from "next";
 import { siteConfig } from "@/data/profile";
 
+export const dynamic = "force-static";
+
 function icon(
   size: "48" | "192" | "512",
   purpose: "any" | "maskable",

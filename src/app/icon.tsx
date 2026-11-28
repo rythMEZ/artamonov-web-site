@@ -1,6 +1,7 @@
 import { ImageResponse } from "next/og";
 import { FaviconImage } from "@/components/brand/favicon-mark";
 
+export const dynamic = "force-static";
 export const contentType = "image/png";
 
 const icons = {
