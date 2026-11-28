@@ -133,5 +133,7 @@ jobs:
               IMAGE='$IMAGE_NAME' IMAGE_TAG='$IMAGE_TAG' docker compose pull web
               IMAGE='$IMAGE_NAME' IMAGE_TAG='$IMAGE_TAG' \
                 docker compose up -d --remove-orphans --wait --wait-timeout 90
+              docker compose exec -T caddy caddy reload \
+                --config /etc/caddy/Caddyfile --adapter caddyfile
               docker compose ps
             "

@@ -246,6 +246,10 @@ volumes:
 Создайте `Caddyfile`:
 
 ```caddyfile
+{
+    acme_ca https://acme-v02.api.letsencrypt.org/directory
+}
+
 {$SITE_DOMAIN} {
     encode zstd gzip
     reverse_proxy web:80
